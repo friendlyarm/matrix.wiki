@@ -1,3 +1,3 @@
-# Welcome To The FriendlyARM Matrix Wiki Homepage
+# Welcome To The FriendlyARM Matrix Wiki
 
-Install
+[Install](https://github.com/friendlyarm/matrix/wiki/Install)
